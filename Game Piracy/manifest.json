@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Block SteamUnlocked",
+  "version": "1.0",
+  "permissions": ["webNavigation"],
+  "host_permissions": [
+    "*://steamunlocked.net/*",
+    "*://www.steamunlocked.net/*",
+    "*://*.steamunlocked.org/*",
+    "*://www.steamunlocked.org/*"
+  ],
+  "background": {
+    "service_worker": "app.js"
+  }
+}
