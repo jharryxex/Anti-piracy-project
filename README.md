@@ -33,7 +33,7 @@
 | Firefox | ❌ | Not yet supported |
 | Safari | ❌ | Not supported |
 
-## How this works 
+## How to Load the json file into your web browser 
 
 1.`git clone https://github.com/jharryxex/Anti-piracy-project.git`
 

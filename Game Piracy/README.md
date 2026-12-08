@@ -24,7 +24,7 @@
 | Firefox | ❌ | Not yet supported |
 | Safari | ❌ | Not supported |
 
-## How this works 
+## How to load the json file into your web browser.
 1. `git clone https://github.com/jharryxex/Anti-piracy-project.git`
 
 2.`Then go chrome://extensions`
