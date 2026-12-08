@@ -25,8 +25,10 @@
 | Safari | ❌ | Not supported |
 
 ## How this works 
+1. `git clone https://github.com/jharryxex/Anti-piracy-project.git`
 
-`git clone https://github.com/jharryxex/Anti-piracy-project.git`
-`Then go chrome://extensions`
-`Then click Load unpacked`
-`Then load the manifest.json to your browser.`
+2.`Then go chrome://extensions`
+
+3.`Then click Load unpacked`
+
+4.`Then load the manifest.json to your browser.`
